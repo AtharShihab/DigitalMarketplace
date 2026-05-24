@@ -1,9 +1,12 @@
 using DigitalMarketplace.Data;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.AspNetCore.Identity;
+using DigitalMarketplace.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
+// Add AuthService to the container.
+builder.Services.AddScoped<IAuthService, AuthService>();
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
@@ -12,8 +15,8 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 // Add identity to the container.
-builder.Services.AddDefaultIdentity<IdentityUser>(options => 
-    options.SignIn.RequireConfirmedAccount = false)
+builder.Services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = true)
+    .AddRoles<IdentityRole>() // <-- Add this line!
     .AddEntityFrameworkStores<ApplicationDbContext>();
 
 var app = builder.Build();

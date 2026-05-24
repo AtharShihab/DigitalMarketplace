@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DigitalMarketplace")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d0f8c6df7467a788ce217c8af5b3718950d4ded1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cced667daf0e0316a8ef285d4e4d7ed06d73f3b8")]
 [assembly: System.Reflection.AssemblyProductAttribute("DigitalMarketplace")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DigitalMarketplace")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
