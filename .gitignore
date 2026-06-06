@@ -1,0 +1,62 @@
+## Ignore Visual Studio temporary files, build results, and
+## user-specific files.
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Mono auto generated files
+*.pidb
+*.resources
+*.mdb
+*.association
+*.msf
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Re]leases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Log]s/
+[Log]files/
+
+# Visual Studio 2015/2017/2019/2022 cache directory
+.vs/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/code-workspace
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Publishing
+publish/
+*publish.xml
+
+# Database / Local DB files
+*.db
+*.sqlite
+*.sqlite3
+
+# UserSecrets
+secrets.json
+appsettings.Development.json
