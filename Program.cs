@@ -1,17 +1,37 @@
 using DigitalMarketplace.Data;
-using Microsoft.EntityFrameworkCore;
-using Microsoft.AspNetCore.Identity;
 using DigitalMarketplace.Services;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add AuthService to the container.
 builder.Services.AddScoped<IAuthService, AuthService>();
 // Add services to the container.
+
+// Register BOTH services as transient (they aren't active yet, just available)
+builder.Services.AddTransient<LocalFileService>();
+builder.Services.AddTransient<CloudFileService>();
+
+// The Factory Delegate: Decide which one to use at runtime
+builder.Services.AddScoped<IFileService>(provider =>
+{
+    var configuration = provider.GetRequiredService<IConfiguration>();
+    var storageProvider = configuration["StorageSettings:Provider"];
+
+    if (storageProvider == "Cloud")
+    {
+        return provider.GetRequiredService<CloudFileService>();
+    }
+
+    return provider.GetRequiredService<LocalFileService>();
+});
+
+builder.Services.AddScoped<IProductService, ProductService>();
 builder.Services.AddControllersWithViews();
 
 // Add postgresql DbContext to the container.
-builder.Services.AddDbContext<ApplicationDbContext>(options => 
+builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 // Add identity to the container.

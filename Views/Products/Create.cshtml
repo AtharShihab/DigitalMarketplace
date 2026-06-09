@@ -1,0 +1,42 @@
+@model DigitalMarketplace.Models.Product
+
+@{
+    ViewData["Title"] = "List a Product";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h2 class="mb-4">@ViewData["Title"]</h2>
+        <form asp-action="Create" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="form-floating mb-3">
+                <input asp-for="Title" class="form-control" placeholder="Product Title" />
+                <label asp-for="Title"></label>
+                <span asp-for="Title" class="text-danger"></span>
+            </div>
+
+            <div class="form-floating mb-3">
+                <textarea asp-for="Description" class="form-control" placeholder="Description" style="height: 150px;"></textarea>
+                <label asp-for="Description"></label>
+                <span asp-for="Description" class="text-danger"></span>
+            </div>
+
+            <div class="form-floating mb-3">
+                <input asp-for="Price" type="number" step="0.01" class="form-control" placeholder="Price" />
+                <label asp-for="Price"></label>
+                <span asp-for="Price" class="text-danger"></span>
+            </div>
+
+            <div class="d-grid gap-2">
+                <button type="submit" class="btn btn-primary btn-lg">Publish Product</button>
+                <a asp-action="Index" class="btn btn-link text-muted">Cancel</a>
+            </div>
+        </form>
+    </div>
+    
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
