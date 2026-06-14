@@ -60,3 +60,6 @@ publish/
 # UserSecrets
 secrets.json
 appsettings.Development.json
+
+# Uploaded Files
+wwwroot/uploads/*
