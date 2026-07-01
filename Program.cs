@@ -27,6 +27,16 @@ builder.Services.AddScoped<IFileService>(provider =>
     return provider.GetRequiredService<LocalFileService>();
 });
 
+// Register the mock payment service
+builder.Services.AddTransient<MockPaymentService>();
+
+// Map the Interface to the Mock Service
+builder.Services.AddScoped<IPaymentService>(provider =>
+{
+    // Later, you can add an appsettings toggle here to switch to SSLCommerz!
+    return provider.GetRequiredService<MockPaymentService>();
+});
+
 builder.Services.AddScoped<IProductService, ProductService>();
 builder.Services.AddControllersWithViews();
 

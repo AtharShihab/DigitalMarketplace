@@ -17,9 +17,12 @@ namespace DigitalMarketplace.Models{
         [Required]
         [Column(TypeName = "decimal(18,2)")]
         public decimal PurchasePrice { get; set; }
+        public decimal PricePaid { get; set; }
 
         // This will be important later when we integrate Stripe
         public string StripeSessionId { get; set; } = string.Empty;
+
+        public string PaymentStatus { get; set; } = "Pending";
 
         public DateTime PurchaseDate { get; set; } = DateTime.UtcNow;
     }
