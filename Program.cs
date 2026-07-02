@@ -38,6 +38,7 @@ builder.Services.AddScoped<IPaymentService>(provider =>
 });
 
 builder.Services.AddScoped<IProductService, ProductService>();
+builder.Services.AddScoped<IPurchaseService, PurchaseService>();
 builder.Services.AddControllersWithViews();
 
 // Add postgresql DbContext to the container.

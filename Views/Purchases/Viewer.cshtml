@@ -1,0 +1,64 @@
+@{
+    ViewData["Title"] = "Secure Document Viewer";
+}
+
+<div class="text-center mb-3">
+    <h2>Secure Viewer</h2>
+    <p class="text-muted">Right-click and downloading have been disabled to protect creator IP.</p>
+</div>
+
+<div id="pdf-container" style="background-color: #333; padding: 20px; text-align: center; border-radius: 8px;" oncontextmenu="return false;">
+    <p id="loading-msg" class="text-white">Loading secure document...</p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+
+<script>
+    // 1. Configure the worker
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.worker.min.js';
+
+    // 2. Point to our secure backend stream
+    const url = '/Purchases/ViewPdf/@ViewBag.ProductId';
+    const container = document.getElementById('pdf-container');
+
+    // 3. Fetch the PDF
+    pdfjsLib.getDocument(url).promise.then(pdf => {
+        
+        // Clear the loading message
+        container.innerHTML = ''; 
+
+        // 4. Loop through ALL pages in the document
+        for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
+            
+            pdf.getPage(pageNum).then(page => {
+                const scale = 1.5;
+                const viewport = page.getViewport({ scale: scale });
+                
+                // Create a brand new canvas for this specific page
+                const canvas = document.createElement('canvas');
+                canvas.style.border = "1px solid black";
+                canvas.style.marginBottom = "20px"; // Adds space between pages
+                canvas.style.maxWidth = "100%";
+                
+                const context = canvas.getContext('2d');
+                canvas.height = viewport.height;
+                canvas.width = viewport.width;
+
+                // Append the canvas to our container
+                container.appendChild(canvas);
+
+                const renderContext = {
+                    canvasContext: context,
+                    viewport: viewport
+                };
+                
+                // Paint the page onto the canvas
+                page.render(renderContext);
+            });
+        }
+        
+    }).catch(err => {
+        console.error("Error loading PDF: ", err);
+        container.innerHTML = '<p class="text-danger">Authentication failed or file is missing. You do not have access to this document.</p>';
+    });
+</script>

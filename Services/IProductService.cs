@@ -5,6 +5,7 @@ namespace DigitalMarketplace.Services
     public interface IProductService
     {
         Task<IEnumerable<Product>> GetAllProductsAsync();
+        Task<Product?> GetProductByIdAsync(Guid id);
         Task CreateProductAsync(Product product);
     }
 }
