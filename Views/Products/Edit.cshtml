@@ -1,4 +1,3 @@
-@using System.IO
 @model DigitalMarketplace.Models.Product
 
 @{
@@ -35,7 +34,7 @@
                 <p class="text-muted small mb-2">
                     @if (!string.IsNullOrEmpty(Model.FileUrl))
                     {
-                        <a href="@Model.FileUrl" target="_blank">@Path.GetFileName(Model.FileUrl)</a>
+                        <a href="@Model.FileUrl" target="_blank">@System.IO.Path.GetFileName(Model.FileUrl)</a>
                     }
                     else
                     {
