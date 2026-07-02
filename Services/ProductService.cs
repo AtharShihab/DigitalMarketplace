@@ -33,5 +33,27 @@ namespace DigitalMarketplace.Services
             await _context.SaveChangesAsync();
         }
 
+        public async Task UpdateProductAsync(Product product)
+        {
+            var existingProduct = await _context.Products.FirstOrDefaultAsync(p => p.Id == product.Id)
+                ?? throw new KeyNotFoundException($"Product with ID {product.Id} not found.");
+
+            existingProduct.Title = product.Title;
+            existingProduct.Description = product.Description;
+            existingProduct.Price = product.Price;
+            existingProduct.FileUrl = product.FileUrl;
+
+            await _context.SaveChangesAsync();
+        }
+
+        public async Task DeleteProductAsync(Guid id)
+        {
+            var product = await _context.Products.FirstOrDefaultAsync(p => p.Id == id)
+                ?? throw new KeyNotFoundException($"Product with ID {id} not found.");
+
+            _context.Products.Remove(product);
+            await _context.SaveChangesAsync();
+        }
+
     }
 }
