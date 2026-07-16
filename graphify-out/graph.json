@@ -75,7 +75,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml",
-      "community": 7,
+      "community": 6,
       "norm_label": "login.cshtml.cs"
     },
     {
@@ -90,7 +90,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:ccfdb38db878d08b",
-      "community": 7,
+      "community": 6,
       "norm_label": "digitalmarketplace.areas.identity.pages.account"
     },
     {
@@ -106,7 +106,7 @@
       },
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml_digitalmarketplace_areas_identity_pages_account_loginmodel",
-      "community": 7,
+      "community": 6,
       "norm_label": "loginmodel"
     },
     {
@@ -116,7 +116,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "pagemodel",
-      "community": 7,
+      "community": 6,
       "norm_label": "pagemodel"
     },
     {
@@ -126,7 +126,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml_cs_signinmanager",
-      "community": 7,
+      "community": 6,
       "norm_label": "signinmanager"
     },
     {
@@ -136,7 +136,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml_cs_ilogger",
-      "community": 7,
+      "community": 6,
       "norm_label": "ilogger"
     },
     {
@@ -146,7 +146,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml_cs_inputmodel",
-      "community": 7,
+      "community": 6,
       "norm_label": "inputmodel"
     },
     {
@@ -156,7 +156,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml_cs_ilist",
-      "community": 7,
+      "community": 6,
       "norm_label": "ilist"
     },
     {
@@ -166,7 +166,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml_cs_authenticationscheme",
-      "community": 7,
+      "community": 6,
       "norm_label": "authenticationscheme"
     },
     {
@@ -183,7 +183,7 @@
       },
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml_digitalmarketplace_areas_identity_pages_account_inputmodel",
-      "community": 7,
+      "community": 6,
       "norm_label": "inputmodel"
     },
     {
@@ -199,7 +199,7 @@
       },
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml_digitalmarketplace_areas_identity_pages_account_loginmodel_ongetasync",
-      "community": 7,
+      "community": 6,
       "norm_label": ".ongetasync()"
     },
     {
@@ -209,7 +209,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml_cs_task",
-      "community": 7,
+      "community": 6,
       "norm_label": "task"
     },
     {
@@ -225,7 +225,7 @@
       },
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml_digitalmarketplace_areas_identity_pages_account_loginmodel_onpostasync",
-      "community": 7,
+      "community": 6,
       "norm_label": ".onpostasync()"
     },
     {
@@ -235,7 +235,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_login_cshtml_cs_iactionresult",
-      "community": 7,
+      "community": 6,
       "norm_label": "iactionresult"
     },
     {
@@ -265,7 +265,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml",
-      "community": 7,
+      "community": 6,
       "norm_label": "register.cshtml.cs"
     },
     {
@@ -281,7 +281,7 @@
       },
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_digitalmarketplace_areas_identity_pages_account_registermodel",
-      "community": 4,
+      "community": 3,
       "norm_label": "registermodel"
     },
     {
@@ -291,7 +291,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_cs_signinmanager",
-      "community": 4,
+      "community": 3,
       "norm_label": "signinmanager"
     },
     {
@@ -301,7 +301,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_cs_usermanager",
-      "community": 4,
+      "community": 3,
       "norm_label": "usermanager"
     },
     {
@@ -311,7 +311,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "iuserstore",
-      "community": 4,
+      "community": 3,
       "norm_label": "iuserstore"
     },
     {
@@ -321,7 +321,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "iuseremailstore",
-      "community": 4,
+      "community": 3,
       "norm_label": "iuseremailstore"
     },
     {
@@ -331,7 +331,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_cs_ilogger",
-      "community": 4,
+      "community": 3,
       "norm_label": "ilogger"
     },
     {
@@ -341,7 +341,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "iemailsender",
-      "community": 4,
+      "community": 3,
       "norm_label": "iemailsender"
     },
     {
@@ -351,7 +351,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_cs_inputmodel",
-      "community": 4,
+      "community": 3,
       "norm_label": "inputmodel"
     },
     {
@@ -361,7 +361,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_cs_ilist",
-      "community": 4,
+      "community": 3,
       "norm_label": "ilist"
     },
     {
@@ -371,7 +371,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_cs_authenticationscheme",
-      "community": 4,
+      "community": 3,
       "norm_label": "authenticationscheme"
     },
     {
@@ -388,7 +388,7 @@
       },
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_digitalmarketplace_areas_identity_pages_account_inputmodel",
-      "community": 7,
+      "community": 6,
       "norm_label": "inputmodel"
     },
     {
@@ -404,7 +404,7 @@
       },
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_digitalmarketplace_areas_identity_pages_account_registermodel_ongetasync",
-      "community": 4,
+      "community": 3,
       "norm_label": ".ongetasync()"
     },
     {
@@ -414,7 +414,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_cs_task",
-      "community": 4,
+      "community": 3,
       "norm_label": "task"
     },
     {
@@ -430,7 +430,7 @@
       },
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_digitalmarketplace_areas_identity_pages_account_registermodel_onpostasync",
-      "community": 4,
+      "community": 3,
       "norm_label": ".onpostasync()"
     },
     {
@@ -440,7 +440,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_cs_iactionresult",
-      "community": 4,
+      "community": 3,
       "norm_label": "iactionresult"
     },
     {
@@ -456,7 +456,7 @@
       },
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_digitalmarketplace_areas_identity_pages_account_registermodel_createuser",
-      "community": 4,
+      "community": 3,
       "norm_label": ".createuser()"
     },
     {
@@ -472,7 +472,7 @@
       },
       "_origin": "ast",
       "id": "areas_identity_pages_account_register_cshtml_digitalmarketplace_areas_identity_pages_account_registermodel_getemailstore",
-      "community": 4,
+      "community": 3,
       "norm_label": ".getemailstore()"
     },
     {
@@ -562,14 +562,14 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "controllers_checkoutcontroller",
-      "community": 3,
+      "community": 0,
       "norm_label": "checkoutcontroller.cs"
     },
     {
       "label": "DigitalMarketplace.Controllers",
       "file_type": "code",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L8",
+      "source_location": "L7",
       "type": "namespace",
       "metadata": {
         "kind": "csharp_namespace",
@@ -577,18 +577,18 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:5bb0f5f31d496802",
-      "community": 3,
+      "community": 0,
       "norm_label": "digitalmarketplace.controllers"
     },
     {
       "label": "CheckoutController",
       "file_type": "code",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L10",
+      "source_location": "L9",
       "metadata": {
         "namespace": "DigitalMarketplace.Controllers",
         "scope_chain": [
-          "s218"
+          "s180"
         ]
       },
       "_origin": "ast",
@@ -617,20 +617,20 @@
       "norm_label": "usermanager"
     },
     {
-      "label": ".Buy()",
+      "label": ".InitiateCheckout()",
       "file_type": "code",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L25",
+      "source_location": "L26",
       "metadata": {
         "namespace": "DigitalMarketplace.Controllers",
         "scope_chain": [
-          "s218"
+          "s180"
         ]
       },
       "_origin": "ast",
-      "id": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_buy",
+      "id": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_initiatecheckout",
       "community": 5,
-      "norm_label": ".buy()"
+      "norm_label": ".initiatecheckout()"
     },
     {
       "label": "Guid",
@@ -673,46 +673,20 @@
       "norm_label": "httppost"
     },
     {
-      "label": ".MockGateway()",
+      "label": ".Success()",
       "file_type": "code",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L58",
+      "source_location": "L44",
       "metadata": {
         "namespace": "DigitalMarketplace.Controllers",
         "scope_chain": [
-          "s218"
+          "s180"
         ]
       },
       "_origin": "ast",
-      "id": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_mockgateway",
+      "id": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_success",
       "community": 5,
-      "norm_label": ".mockgateway()"
-    },
-    {
-      "label": "AllowAnonymous",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "allowanonymous",
-      "community": 5,
-      "norm_label": "allowanonymous"
-    },
-    {
-      "label": ".Callback()",
-      "file_type": "code",
-      "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L68",
-      "metadata": {
-        "namespace": "DigitalMarketplace.Controllers",
-        "scope_chain": [
-          "s218"
-        ]
-      },
-      "_origin": "ast",
-      "id": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_callback",
-      "community": 5,
-      "norm_label": ".callback()"
+      "norm_label": ".success()"
     },
     {
       "label": "IFormCollection",
@@ -720,9 +694,61 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "id": "controllers_checkoutcontroller_cs_iformcollection",
+      "id": "iformcollection",
       "community": 5,
       "norm_label": "iformcollection"
+    },
+    {
+      "label": "IgnoreAntiforgeryToken",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "ignoreantiforgerytoken",
+      "community": 5,
+      "norm_label": "ignoreantiforgerytoken"
+    },
+    {
+      "label": "Route",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "route",
+      "community": 5,
+      "norm_label": "route"
+    },
+    {
+      "label": ".Fail()",
+      "file_type": "code",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L61",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Controllers",
+        "scope_chain": [
+          "s180"
+        ]
+      },
+      "_origin": "ast",
+      "id": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_fail",
+      "community": 5,
+      "norm_label": ".fail()"
+    },
+    {
+      "label": ".Cancel()",
+      "file_type": "code",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L71",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Controllers",
+        "scope_chain": [
+          "s180"
+        ]
+      },
+      "_origin": "ast",
+      "id": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_cancel",
+      "community": 5,
+      "norm_label": ".cancel()"
     },
     {
       "label": "HomeController.cs",
@@ -731,7 +757,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "controllers_homecontroller",
-      "community": 3,
+      "community": 0,
       "norm_label": "homecontroller.cs"
     },
     {
@@ -825,7 +851,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "controllers_productscontroller",
-      "community": 3,
+      "community": 0,
       "norm_label": "productscontroller.cs"
     },
     {
@@ -1021,7 +1047,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "controllers_purchasescontroller",
-      "community": 3,
+      "community": 8,
       "norm_label": "purchasescontroller.cs"
     },
     {
@@ -1145,7 +1171,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "data_applicationdbcontext",
-      "community": 1,
+      "community": 0,
       "norm_label": "applicationdbcontext.cs"
     },
     {
@@ -1160,7 +1186,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:daed75dfdb44df3d",
-      "community": 3,
+      "community": 0,
       "norm_label": "digitalmarketplace.data"
     },
     {
@@ -1176,7 +1202,7 @@
       },
       "_origin": "ast",
       "id": "data_applicationdbcontext_digitalmarketplace_data_applicationdbcontext",
-      "community": 1,
+      "community": 0,
       "norm_label": "applicationdbcontext"
     },
     {
@@ -1186,7 +1212,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "identitydbcontext",
-      "community": 1,
+      "community": 0,
       "norm_label": "identitydbcontext"
     },
     {
@@ -1196,7 +1222,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "dbset",
-      "community": 1,
+      "community": 0,
       "norm_label": "dbset"
     },
     {
@@ -1206,7 +1232,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "digitalmarketplace_csproj_digitalmarketplace",
-      "community": 11,
+      "community": 9,
       "norm_label": "digitalmarketplace"
     },
     {
@@ -1216,7 +1242,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "framework_net8_0",
-      "community": 11,
+      "community": 9,
       "norm_label": "net8.0"
     },
     {
@@ -1226,7 +1252,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "nuget_microsoft_aspnetcore_identity_entityframeworkcore",
-      "community": 11,
+      "community": 9,
       "norm_label": "microsoft.aspnetcore.identity.entityframeworkcore (8.0.*)"
     },
     {
@@ -1236,7 +1262,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "nuget_microsoft_aspnetcore_identity_ui",
-      "community": 11,
+      "community": 9,
       "norm_label": "microsoft.aspnetcore.identity.ui (8.0.*)"
     },
     {
@@ -1246,7 +1272,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "nuget_microsoft_entityframeworkcore_design",
-      "community": 11,
+      "community": 9,
       "norm_label": "microsoft.entityframeworkcore.design (8.0.*)"
     },
     {
@@ -1256,7 +1282,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "nuget_microsoft_entityframeworkcore_tools",
-      "community": 11,
+      "community": 9,
       "norm_label": "microsoft.entityframeworkcore.tools (8.0.*)"
     },
     {
@@ -1266,7 +1292,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "nuget_microsoft_visualstudio_web_codegeneration_design",
-      "community": 11,
+      "community": 9,
       "norm_label": "microsoft.visualstudio.web.codegeneration.design (8.0.0)"
     },
     {
@@ -1276,7 +1302,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "nuget_npgsql_entityframeworkcore_postgresql",
-      "community": 11,
+      "community": 9,
       "norm_label": "npgsql.entityframeworkcore.postgresql (8.0.*)"
     },
     {
@@ -1286,7 +1312,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "sdk_microsoft_net_sdk_web",
-      "community": 11,
+      "community": 9,
       "norm_label": "microsoft.net.sdk.web"
     },
     {
@@ -1306,7 +1332,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "migrations_20260517172108_initialcreate_designer",
-      "community": 0,
+      "community": 1,
       "norm_label": "20260517172108_initialcreate.designer.cs"
     },
     {
@@ -1321,7 +1347,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:7707906fe9026b78",
-      "community": 0,
+      "community": 1,
       "norm_label": "digitalmarketplace.migrations"
     },
     {
@@ -1337,7 +1363,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260517172108_initialcreate_designer_digitalmarketplace_migrations_initialcreate",
-      "community": 0,
+      "community": 1,
       "norm_label": "initialcreate"
     },
     {
@@ -1353,7 +1379,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260517172108_initialcreate_designer_digitalmarketplace_migrations_initialcreate_buildtargetmodel",
-      "community": 0,
+      "community": 1,
       "norm_label": ".buildtargetmodel()"
     },
     {
@@ -1363,7 +1389,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "migrations_20260517172108_initialcreate_designer_cs_modelbuilder",
-      "community": 0,
+      "community": 1,
       "norm_label": "modelbuilder"
     },
     {
@@ -1373,7 +1399,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "migrations_20260517172108_initialcreate",
-      "community": 0,
+      "community": 1,
       "norm_label": "20260517172108_initialcreate.cs"
     },
     {
@@ -1389,7 +1415,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260517172108_initialcreate_digitalmarketplace_migrations_initialcreate",
-      "community": 0,
+      "community": 1,
       "norm_label": "initialcreate"
     },
     {
@@ -1399,7 +1425,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "migration",
-      "community": 0,
+      "community": 1,
       "norm_label": "migration"
     },
     {
@@ -1415,7 +1441,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260517172108_initialcreate_digitalmarketplace_migrations_initialcreate_up",
-      "community": 0,
+      "community": 1,
       "norm_label": ".up()"
     },
     {
@@ -1425,7 +1451,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "migrations_20260517172108_initialcreate_cs_migrationbuilder",
-      "community": 0,
+      "community": 1,
       "norm_label": "migrationbuilder"
     },
     {
@@ -1441,7 +1467,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260517172108_initialcreate_digitalmarketplace_migrations_initialcreate_down",
-      "community": 0,
+      "community": 1,
       "norm_label": ".down()"
     },
     {
@@ -1451,7 +1477,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "migrations_20260518164132_addmarketplacetables_designer",
-      "community": 0,
+      "community": 1,
       "norm_label": "20260518164132_addmarketplacetables.designer.cs"
     },
     {
@@ -1467,7 +1493,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260518164132_addmarketplacetables_designer_digitalmarketplace_migrations_addmarketplacetables",
-      "community": 0,
+      "community": 1,
       "norm_label": "addmarketplacetables"
     },
     {
@@ -1483,7 +1509,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260518164132_addmarketplacetables_designer_digitalmarketplace_migrations_addmarketplacetables_buildtargetmodel",
-      "community": 0,
+      "community": 1,
       "norm_label": ".buildtargetmodel()"
     },
     {
@@ -1493,7 +1519,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "migrations_20260518164132_addmarketplacetables_designer_cs_modelbuilder",
-      "community": 0,
+      "community": 1,
       "norm_label": "modelbuilder"
     },
     {
@@ -1503,7 +1529,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "migrations_20260518164132_addmarketplacetables",
-      "community": 0,
+      "community": 1,
       "norm_label": "20260518164132_addmarketplacetables.cs"
     },
     {
@@ -1519,7 +1545,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260518164132_addmarketplacetables_digitalmarketplace_migrations_addmarketplacetables",
-      "community": 0,
+      "community": 1,
       "norm_label": "addmarketplacetables"
     },
     {
@@ -1535,7 +1561,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260518164132_addmarketplacetables_digitalmarketplace_migrations_addmarketplacetables_up",
-      "community": 0,
+      "community": 1,
       "norm_label": ".up()"
     },
     {
@@ -1545,7 +1571,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "migrations_20260518164132_addmarketplacetables_cs_migrationbuilder",
-      "community": 0,
+      "community": 1,
       "norm_label": "migrationbuilder"
     },
     {
@@ -1561,7 +1587,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260518164132_addmarketplacetables_digitalmarketplace_migrations_addmarketplacetables_down",
-      "community": 0,
+      "community": 1,
       "norm_label": ".down()"
     },
     {
@@ -1571,7 +1597,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "migrations_20260701210559_addpaymentstatustopurchases_designer",
-      "community": 0,
+      "community": 1,
       "norm_label": "20260701210559_addpaymentstatustopurchases.designer.cs"
     },
     {
@@ -1587,7 +1613,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260701210559_addpaymentstatustopurchases_designer_digitalmarketplace_migrations_addpaymentstatustopurchases",
-      "community": 0,
+      "community": 1,
       "norm_label": "addpaymentstatustopurchases"
     },
     {
@@ -1603,7 +1629,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260701210559_addpaymentstatustopurchases_designer_digitalmarketplace_migrations_addpaymentstatustopurchases_buildtargetmodel",
-      "community": 0,
+      "community": 1,
       "norm_label": ".buildtargetmodel()"
     },
     {
@@ -1613,7 +1639,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "migrations_20260701210559_addpaymentstatustopurchases_designer_cs_modelbuilder",
-      "community": 0,
+      "community": 1,
       "norm_label": "modelbuilder"
     },
     {
@@ -1623,7 +1649,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "migrations_20260701210559_addpaymentstatustopurchases",
-      "community": 0,
+      "community": 1,
       "norm_label": "20260701210559_addpaymentstatustopurchases.cs"
     },
     {
@@ -1639,7 +1665,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260701210559_addpaymentstatustopurchases_digitalmarketplace_migrations_addpaymentstatustopurchases",
-      "community": 0,
+      "community": 1,
       "norm_label": "addpaymentstatustopurchases"
     },
     {
@@ -1655,7 +1681,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260701210559_addpaymentstatustopurchases_digitalmarketplace_migrations_addpaymentstatustopurchases_up",
-      "community": 0,
+      "community": 1,
       "norm_label": ".up()"
     },
     {
@@ -1665,7 +1691,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "migrations_20260701210559_addpaymentstatustopurchases_cs_migrationbuilder",
-      "community": 0,
+      "community": 1,
       "norm_label": "migrationbuilder"
     },
     {
@@ -1681,7 +1707,7 @@
       },
       "_origin": "ast",
       "id": "migrations_20260701210559_addpaymentstatustopurchases_digitalmarketplace_migrations_addpaymentstatustopurchases_down",
-      "community": 0,
+      "community": 1,
       "norm_label": ".down()"
     },
     {
@@ -1691,7 +1717,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "migrations_applicationdbcontextmodelsnapshot",
-      "community": 0,
+      "community": 1,
       "norm_label": "applicationdbcontextmodelsnapshot.cs"
     },
     {
@@ -1707,7 +1733,7 @@
       },
       "_origin": "ast",
       "id": "migrations_applicationdbcontextmodelsnapshot_digitalmarketplace_migrations_applicationdbcontextmodelsnapshot",
-      "community": 0,
+      "community": 1,
       "norm_label": "applicationdbcontextmodelsnapshot"
     },
     {
@@ -1717,7 +1743,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "modelsnapshot",
-      "community": 0,
+      "community": 1,
       "norm_label": "modelsnapshot"
     },
     {
@@ -1733,7 +1759,7 @@
       },
       "_origin": "ast",
       "id": "migrations_applicationdbcontextmodelsnapshot_digitalmarketplace_migrations_applicationdbcontextmodelsnapshot_buildmodel",
-      "community": 0,
+      "community": 1,
       "norm_label": ".buildmodel()"
     },
     {
@@ -1743,7 +1769,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "migrations_applicationdbcontextmodelsnapshot_cs_modelbuilder",
-      "community": 0,
+      "community": 1,
       "norm_label": "modelbuilder"
     },
     {
@@ -1753,7 +1779,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "models_errorviewmodel",
-      "community": 3,
+      "community": 0,
       "norm_label": "errorviewmodel.cs"
     },
     {
@@ -1768,7 +1794,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:b38f8e118c7c65fa",
-      "community": 3,
+      "community": 0,
       "norm_label": "digitalmarketplace.models"
     },
     {
@@ -1784,7 +1810,7 @@
       },
       "_origin": "ast",
       "id": "models_errorviewmodel_digitalmarketplace_models_errorviewmodel",
-      "community": 3,
+      "community": 0,
       "norm_label": "errorviewmodel"
     },
     {
@@ -1794,7 +1820,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "models_product",
-      "community": 3,
+      "community": 0,
       "norm_label": "product.cs"
     },
     {
@@ -1810,7 +1836,7 @@
       },
       "_origin": "ast",
       "id": "models_product_digitalmarketplace_models_product",
-      "community": 1,
+      "community": 2,
       "norm_label": "product"
     },
     {
@@ -1820,7 +1846,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "models_product_cs_guid",
-      "community": 1,
+      "community": 2,
       "norm_label": "guid"
     },
     {
@@ -1830,7 +1856,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "models_product_cs_datetime",
-      "community": 1,
+      "community": 2,
       "norm_label": "datetime"
     },
     {
@@ -1840,7 +1866,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "models_purchase",
-      "community": 1,
+      "community": 0,
       "norm_label": "purchase.cs"
     },
     {
@@ -1856,7 +1882,7 @@
       },
       "_origin": "ast",
       "id": "models_purchase_digitalmarketplace_models_purchase",
-      "community": 1,
+      "community": 0,
       "norm_label": "purchase"
     },
     {
@@ -1866,7 +1892,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "models_purchase_cs_guid",
-      "community": 1,
+      "community": 0,
       "norm_label": "guid"
     },
     {
@@ -1876,7 +1902,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "models_purchase_cs_datetime",
-      "community": 1,
+      "community": 0,
       "norm_label": "datetime"
     },
     {
@@ -1886,7 +1912,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "program",
-      "community": 3,
+      "community": 0,
       "norm_label": "program.cs"
     },
     {
@@ -1896,7 +1922,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "properties_launchsettings",
-      "community": 9,
+      "community": 7,
       "norm_label": "launchsettings.json"
     },
     {
@@ -1906,7 +1932,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "properties_launchsettings_schema",
-      "community": 9,
+      "community": 7,
       "norm_label": "$schema"
     },
     {
@@ -1916,7 +1942,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "properties_launchsettings_profiles",
-      "community": 9,
+      "community": 7,
       "norm_label": "profiles"
     },
     {
@@ -1926,7 +1952,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "properties_launchsettings_profiles_http",
-      "community": 9,
+      "community": 7,
       "norm_label": "http"
     },
     {
@@ -1936,7 +1962,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "properties_launchsettings_http_commandname",
-      "community": 9,
+      "community": 7,
       "norm_label": "commandname"
     },
     {
@@ -1946,7 +1972,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "properties_launchsettings_http_dotnetrunmessages",
-      "community": 9,
+      "community": 7,
       "norm_label": "dotnetrunmessages"
     },
     {
@@ -1956,7 +1982,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "properties_launchsettings_http_launchbrowser",
-      "community": 9,
+      "community": 7,
       "norm_label": "launchbrowser"
     },
     {
@@ -1966,7 +1992,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "properties_launchsettings_http_applicationurl",
-      "community": 9,
+      "community": 7,
       "norm_label": "applicationurl"
     },
     {
@@ -1976,7 +2002,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "properties_launchsettings_http_environmentvariables",
-      "community": 9,
+      "community": 7,
       "norm_label": "environmentvariables"
     },
     {
@@ -1986,7 +2012,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "properties_launchsettings_environmentvariables_aspnetcore_environment",
-      "community": 9,
+      "community": 7,
       "norm_label": "aspnetcore_environment"
     },
     {
@@ -1996,7 +2022,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "properties_launchsettings_profiles_https",
-      "community": 9,
+      "community": 7,
       "norm_label": "https"
     },
     {
@@ -2006,7 +2032,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "properties_launchsettings_https_commandname",
-      "community": 9,
+      "community": 7,
       "norm_label": "commandname"
     },
     {
@@ -2016,7 +2042,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "properties_launchsettings_https_dotnetrunmessages",
-      "community": 9,
+      "community": 7,
       "norm_label": "dotnetrunmessages"
     },
     {
@@ -2026,7 +2052,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "properties_launchsettings_https_launchbrowser",
-      "community": 9,
+      "community": 7,
       "norm_label": "launchbrowser"
     },
     {
@@ -2036,7 +2062,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "properties_launchsettings_https_applicationurl",
-      "community": 9,
+      "community": 7,
       "norm_label": "applicationurl"
     },
     {
@@ -2046,8 +2072,101 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "properties_launchsettings_https_environmentvariables",
-      "community": 9,
+      "community": 7,
       "norm_label": "environmentvariables"
+    },
+    {
+      "label": "AamarPayPaymentService.cs",
+      "file_type": "code",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "services_aamarpaypaymentservice",
+      "community": 0,
+      "norm_label": "aamarpaypaymentservice.cs"
+    },
+    {
+      "label": "DigitalMarketplace.Services",
+      "file_type": "code",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L7",
+      "type": "namespace",
+      "metadata": {
+        "kind": "csharp_namespace",
+        "namespace": "DigitalMarketplace.Services"
+      },
+      "_origin": "ast",
+      "id": "csharp_namespace:bc3154675e8fecbd",
+      "community": 0,
+      "norm_label": "digitalmarketplace.services"
+    },
+    {
+      "label": "AamarPayPaymentService",
+      "file_type": "code",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L9",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Services",
+        "scope_chain": [
+          "s148"
+        ]
+      },
+      "_origin": "ast",
+      "id": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice",
+      "community": 0,
+      "norm_label": "aamarpaypaymentservice"
+    },
+    {
+      "label": "HttpClient",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "httpclient",
+      "community": 0,
+      "norm_label": "httpclient"
+    },
+    {
+      "label": ".InitiatePaymentAsync()",
+      "file_type": "code",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L20",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Services",
+        "scope_chain": [
+          "s148"
+        ]
+      },
+      "_origin": "ast",
+      "id": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice_initiatepaymentasync",
+      "community": 0,
+      "norm_label": ".initiatepaymentasync()"
+    },
+    {
+      "label": "Task",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "services_aamarpaypaymentservice_cs_task",
+      "community": 0,
+      "norm_label": "task"
+    },
+    {
+      "label": ".ValidatePaymentAsync()",
+      "file_type": "code",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L55",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Services",
+        "scope_chain": [
+          "s148"
+        ]
+      },
+      "_origin": "ast",
+      "id": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice_validatepaymentasync",
+      "community": 0,
+      "norm_label": ".validatepaymentasync()"
     },
     {
       "label": "AuthService.cs",
@@ -2056,23 +2175,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_authservice",
-      "community": 4,
-      "norm_label": "authservice.cs"
-    },
-    {
-      "label": "DigitalMarketplace.Services",
-      "file_type": "code",
-      "source_file": "Services/AuthService.cs",
-      "source_location": "L3",
-      "type": "namespace",
-      "metadata": {
-        "kind": "csharp_namespace",
-        "namespace": "DigitalMarketplace.Services"
-      },
-      "_origin": "ast",
-      "id": "csharp_namespace:bc3154675e8fecbd",
       "community": 3,
-      "norm_label": "digitalmarketplace.services"
+      "norm_label": "authservice.cs"
     },
     {
       "label": "AuthService",
@@ -2087,7 +2191,7 @@
       },
       "_origin": "ast",
       "id": "services_authservice_digitalmarketplace_services_authservice",
-      "community": 4,
+      "community": 3,
       "norm_label": "authservice"
     },
     {
@@ -2097,7 +2201,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_authservice_cs_usermanager",
-      "community": 4,
+      "community": 3,
       "norm_label": "usermanager"
     },
     {
@@ -2107,7 +2211,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "rolemanager",
-      "community": 4,
+      "community": 3,
       "norm_label": "rolemanager"
     },
     {
@@ -2123,7 +2227,7 @@
       },
       "_origin": "ast",
       "id": "services_authservice_digitalmarketplace_services_authservice_assignroleasync",
-      "community": 1,
+      "community": 3,
       "norm_label": ".assignroleasync()"
     },
     {
@@ -2133,7 +2237,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_authservice_cs_task",
-      "community": 1,
+      "community": 3,
       "norm_label": "task"
     },
     {
@@ -2221,7 +2325,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_iauthservice",
-      "community": 4,
+      "community": 3,
       "norm_label": "iauthservice.cs"
     },
     {
@@ -2237,7 +2341,7 @@
       },
       "_origin": "ast",
       "id": "services_iauthservice_digitalmarketplace_services_iauthservice",
-      "community": 4,
+      "community": 3,
       "norm_label": "iauthservice"
     },
     {
@@ -2253,7 +2357,7 @@
       },
       "_origin": "ast",
       "id": "services_iauthservice_digitalmarketplace_services_iauthservice_assignroleasync",
-      "community": 4,
+      "community": 3,
       "norm_label": ".assignroleasync()"
     },
     {
@@ -2263,7 +2367,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_iauthservice_cs_task",
-      "community": 4,
+      "community": 3,
       "norm_label": "task"
     },
     {
@@ -2273,7 +2377,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_ifileservice",
-      "community": 3,
+      "community": 0,
       "norm_label": "ifileservice.cs"
     },
     {
@@ -2351,7 +2455,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_ipaymentservice",
-      "community": 5,
+      "community": 0,
       "norm_label": "ipaymentservice.cs"
     },
     {
@@ -2362,28 +2466,28 @@
       "metadata": {
         "namespace": "DigitalMarketplace.Services",
         "scope_chain": [
-          "s70"
+          "s64"
         ]
       },
       "_origin": "ast",
       "id": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice",
-      "community": 5,
+      "community": 0,
       "norm_label": "ipaymentservice"
     },
     {
       "label": ".InitiatePaymentAsync()",
       "file_type": "code",
       "source_file": "Services/IPaymentService.cs",
-      "source_location": "L9",
+      "source_location": "L8",
       "metadata": {
         "namespace": "DigitalMarketplace.Services",
         "scope_chain": [
-          "s70"
+          "s64"
         ]
       },
       "_origin": "ast",
       "id": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice_initiatepaymentasync",
-      "community": 5,
+      "community": 0,
       "norm_label": ".initiatepaymentasync()"
     },
     {
@@ -2393,34 +2497,24 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_ipaymentservice_cs_task",
-      "community": 5,
+      "community": 0,
       "norm_label": "task"
     },
     {
       "label": ".ValidatePaymentAsync()",
       "file_type": "code",
       "source_file": "Services/IPaymentService.cs",
-      "source_location": "L12",
+      "source_location": "L9",
       "metadata": {
         "namespace": "DigitalMarketplace.Services",
         "scope_chain": [
-          "s70"
+          "s64"
         ]
       },
       "_origin": "ast",
       "id": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice_validatepaymentasync",
-      "community": 5,
+      "community": 0,
       "norm_label": ".validatepaymentasync()"
-    },
-    {
-      "label": "IFormCollection",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "services_ipaymentservice_cs_iformcollection",
-      "community": 5,
-      "norm_label": "iformcollection"
     },
     {
       "label": "IProductService.cs",
@@ -2429,7 +2523,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_iproductservice",
-      "community": 3,
+      "community": 0,
       "norm_label": "iproductservice.cs"
     },
     {
@@ -2565,7 +2659,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_ipurchaseservice",
-      "community": 8,
+      "community": 5,
       "norm_label": "ipurchaseservice.cs"
     },
     {
@@ -2576,12 +2670,12 @@
       "metadata": {
         "namespace": "DigitalMarketplace.Services",
         "scope_chain": [
-          "s117"
+          "s112"
         ]
       },
       "_origin": "ast",
       "id": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice",
-      "community": 8,
+      "community": 5,
       "norm_label": "ipurchaseservice"
     },
     {
@@ -2592,12 +2686,12 @@
       "metadata": {
         "namespace": "DigitalMarketplace.Services",
         "scope_chain": [
-          "s117"
+          "s112"
         ]
       },
       "_origin": "ast",
       "id": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_hasuserpurchasedproductasync",
-      "community": 8,
+      "community": 5,
       "norm_label": ".hasuserpurchasedproductasync()"
     },
     {
@@ -2607,7 +2701,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_ipurchaseservice_cs_guid",
-      "community": 8,
+      "community": 5,
       "norm_label": "guid"
     },
     {
@@ -2617,7 +2711,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_ipurchaseservice_cs_task",
-      "community": 8,
+      "community": 5,
       "norm_label": "task"
     },
     {
@@ -2628,12 +2722,12 @@
       "metadata": {
         "namespace": "DigitalMarketplace.Services",
         "scope_chain": [
-          "s117"
+          "s112"
         ]
       },
       "_origin": "ast",
       "id": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_getuserpurchasesasync",
-      "community": 8,
+      "community": 5,
       "norm_label": ".getuserpurchasesasync()"
     },
     {
@@ -2643,8 +2737,56 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_ipurchaseservice_cs_ienumerable",
-      "community": 8,
+      "community": 5,
       "norm_label": "ienumerable"
+    },
+    {
+      "label": ".CreatePendingPurchaseAsync()",
+      "file_type": "code",
+      "source_file": "Services/IPurchaseService.cs",
+      "source_location": "L12",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Services",
+        "scope_chain": [
+          "s112"
+        ]
+      },
+      "_origin": "ast",
+      "id": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_creatependingpurchaseasync",
+      "community": 5,
+      "norm_label": ".creatependingpurchaseasync()"
+    },
+    {
+      "label": ".MarkPurchaseCompletedAsync()",
+      "file_type": "code",
+      "source_file": "Services/IPurchaseService.cs",
+      "source_location": "L13",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Services",
+        "scope_chain": [
+          "s112"
+        ]
+      },
+      "_origin": "ast",
+      "id": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_markpurchasecompletedasync",
+      "community": 5,
+      "norm_label": ".markpurchasecompletedasync()"
+    },
+    {
+      "label": ".MarkPurchaseFailedAsync()",
+      "file_type": "code",
+      "source_file": "Services/IPurchaseService.cs",
+      "source_location": "L14",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Services",
+        "scope_chain": [
+          "s112"
+        ]
+      },
+      "_origin": "ast",
+      "id": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_markpurchasefailedasync",
+      "community": 5,
+      "norm_label": ".markpurchasefailedasync()"
     },
     {
       "label": "LocalFileService.cs",
@@ -2735,91 +2877,13 @@
       "norm_label": "iformfile"
     },
     {
-      "label": "MockPaymentService.cs",
-      "file_type": "code",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "services_mockpaymentservice",
-      "community": 3,
-      "norm_label": "mockpaymentservice.cs"
-    },
-    {
-      "label": "MockPaymentService",
-      "file_type": "code",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L6",
-      "metadata": {
-        "namespace": "DigitalMarketplace.Services",
-        "scope_chain": [
-          "s70"
-        ]
-      },
-      "_origin": "ast",
-      "id": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice",
-      "community": 3,
-      "norm_label": "mockpaymentservice"
-    },
-    {
-      "label": ".InitiatePaymentAsync()",
-      "file_type": "code",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L8",
-      "metadata": {
-        "namespace": "DigitalMarketplace.Services",
-        "scope_chain": [
-          "s70"
-        ]
-      },
-      "_origin": "ast",
-      "id": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice_initiatepaymentasync",
-      "community": 3,
-      "norm_label": ".initiatepaymentasync()"
-    },
-    {
-      "label": "Task",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "services_mockpaymentservice_cs_task",
-      "community": 3,
-      "norm_label": "task"
-    },
-    {
-      "label": ".ValidatePaymentAsync()",
-      "file_type": "code",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L16",
-      "metadata": {
-        "namespace": "DigitalMarketplace.Services",
-        "scope_chain": [
-          "s70"
-        ]
-      },
-      "_origin": "ast",
-      "id": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice_validatepaymentasync",
-      "community": 3,
-      "norm_label": ".validatepaymentasync()"
-    },
-    {
-      "label": "IFormCollection",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "services_mockpaymentservice_cs_iformcollection",
-      "community": 3,
-      "norm_label": "iformcollection"
-    },
-    {
       "label": "ProductService.cs",
       "file_type": "code",
       "source_file": "Services/ProductService.cs",
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_productservice",
-      "community": 3,
+      "community": 0,
       "norm_label": "productservice.cs"
     },
     {
@@ -2835,7 +2899,7 @@
       },
       "_origin": "ast",
       "id": "services_productservice_digitalmarketplace_services_productservice",
-      "community": 1,
+      "community": 10,
       "norm_label": "productservice"
     },
     {
@@ -2851,7 +2915,7 @@
       },
       "_origin": "ast",
       "id": "services_productservice_digitalmarketplace_services_productservice_getallproductsasync",
-      "community": 1,
+      "community": 10,
       "norm_label": ".getallproductsasync()"
     },
     {
@@ -2861,7 +2925,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_productservice_cs_task",
-      "community": 1,
+      "community": 10,
       "norm_label": "task"
     },
     {
@@ -2871,7 +2935,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_productservice_cs_ienumerable",
-      "community": 1,
+      "community": 10,
       "norm_label": "ienumerable"
     },
     {
@@ -2887,7 +2951,7 @@
       },
       "_origin": "ast",
       "id": "services_productservice_digitalmarketplace_services_productservice_getproductbyidasync",
-      "community": 1,
+      "community": 10,
       "norm_label": ".getproductbyidasync()"
     },
     {
@@ -2897,7 +2961,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_productservice_cs_guid",
-      "community": 1,
+      "community": 10,
       "norm_label": "guid"
     },
     {
@@ -2913,7 +2977,7 @@
       },
       "_origin": "ast",
       "id": "services_productservice_digitalmarketplace_services_productservice_createproductasync",
-      "community": 1,
+      "community": 10,
       "norm_label": ".createproductasync()"
     },
     {
@@ -2929,7 +2993,7 @@
       },
       "_origin": "ast",
       "id": "services_productservice_digitalmarketplace_services_productservice_updateproductasync",
-      "community": 1,
+      "community": 10,
       "norm_label": ".updateproductasync()"
     },
     {
@@ -2945,7 +3009,7 @@
       },
       "_origin": "ast",
       "id": "services_productservice_digitalmarketplace_services_productservice_deleteproductasync",
-      "community": 1,
+      "community": 10,
       "norm_label": ".deleteproductasync()"
     },
     {
@@ -2955,7 +3019,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_purchaseservice",
-      "community": 3,
+      "community": 0,
       "norm_label": "purchaseservice.cs"
     },
     {
@@ -2966,12 +3030,12 @@
       "metadata": {
         "namespace": "DigitalMarketplace.Services",
         "scope_chain": [
-          "s207"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "services_purchaseservice_digitalmarketplace_services_purchaseservice",
-      "community": 1,
+      "community": 11,
       "norm_label": "purchaseservice"
     },
     {
@@ -2982,12 +3046,12 @@
       "metadata": {
         "namespace": "DigitalMarketplace.Services",
         "scope_chain": [
-          "s207"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "services_purchaseservice_digitalmarketplace_services_purchaseservice_hasuserpurchasedproductasync",
-      "community": 1,
+      "community": 11,
       "norm_label": ".hasuserpurchasedproductasync()"
     },
     {
@@ -2997,7 +3061,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_purchaseservice_cs_guid",
-      "community": 1,
+      "community": 11,
       "norm_label": "guid"
     },
     {
@@ -3007,7 +3071,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_purchaseservice_cs_task",
-      "community": 1,
+      "community": 11,
       "norm_label": "task"
     },
     {
@@ -3018,12 +3082,12 @@
       "metadata": {
         "namespace": "DigitalMarketplace.Services",
         "scope_chain": [
-          "s207"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "services_purchaseservice_digitalmarketplace_services_purchaseservice_getuserpurchasesasync",
-      "community": 1,
+      "community": 11,
       "norm_label": ".getuserpurchasesasync()"
     },
     {
@@ -3033,18 +3097,127 @@
       "source_location": "",
       "_origin": "ast",
       "id": "services_purchaseservice_cs_ienumerable",
-      "community": 1,
+      "community": 11,
       "norm_label": "ienumerable"
     },
     {
-      "label": "MockGateway.cshtml",
+      "label": ".CreatePendingPurchaseAsync()",
       "file_type": "code",
-      "source_file": "Views/Checkout/MockGateway.cshtml",
+      "source_file": "Services/PurchaseService.cs",
+      "source_location": "L40",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Services",
+        "scope_chain": [
+          "s199"
+        ]
+      },
+      "_origin": "ast",
+      "id": "services_purchaseservice_digitalmarketplace_services_purchaseservice_creatependingpurchaseasync",
+      "community": 11,
+      "norm_label": ".creatependingpurchaseasync()"
+    },
+    {
+      "label": ".MarkPurchaseCompletedAsync()",
+      "file_type": "code",
+      "source_file": "Services/PurchaseService.cs",
+      "source_location": "L60",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Services",
+        "scope_chain": [
+          "s199"
+        ]
+      },
+      "_origin": "ast",
+      "id": "services_purchaseservice_digitalmarketplace_services_purchaseservice_markpurchasecompletedasync",
+      "community": 11,
+      "norm_label": ".markpurchasecompletedasync()"
+    },
+    {
+      "label": ".MarkPurchaseFailedAsync()",
+      "file_type": "code",
+      "source_file": "Services/PurchaseService.cs",
+      "source_location": "L73",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Services",
+        "scope_chain": [
+          "s199"
+        ]
+      },
+      "_origin": "ast",
+      "id": "services_purchaseservice_digitalmarketplace_services_purchaseservice_markpurchasefailedasync",
+      "community": 11,
+      "norm_label": ".markpurchasefailedasync()"
+    },
+    {
+      "label": "AamarPaySettings.cs",
+      "file_type": "code",
+      "source_file": "Settings/AamarPaySettings.cs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "settings_aamarpaysettings",
+      "community": 0,
+      "norm_label": "aamarpaysettings.cs"
+    },
+    {
+      "label": "DigitalMarketplace.Settings",
+      "file_type": "code",
+      "source_file": "Settings/AamarPaySettings.cs",
+      "source_location": "L1",
+      "type": "namespace",
+      "metadata": {
+        "kind": "csharp_namespace",
+        "namespace": "DigitalMarketplace.Settings"
+      },
+      "_origin": "ast",
+      "id": "csharp_namespace:775b4846b8a54a1a",
+      "community": 0,
+      "norm_label": "digitalmarketplace.settings"
+    },
+    {
+      "label": "AamarPaySettings",
+      "file_type": "code",
+      "source_file": "Settings/AamarPaySettings.cs",
+      "source_location": "L3",
+      "metadata": {
+        "namespace": "DigitalMarketplace.Settings",
+        "scope_chain": [
+          "s0"
+        ]
+      },
+      "_origin": "ast",
+      "id": "settings_aamarpaysettings_digitalmarketplace_settings_aamarpaysettings",
+      "community": 0,
+      "norm_label": "aamarpaysettings"
+    },
+    {
+      "label": "PaymentCancelled.cshtml",
+      "file_type": "code",
+      "source_file": "Views/Checkout/PaymentCancelled.cshtml",
       "source_location": null,
       "_origin": "ast",
-      "id": "views_checkout_mockgateway",
+      "id": "views_checkout_paymentcancelled",
       "community": 29,
-      "norm_label": "mockgateway.cshtml"
+      "norm_label": "paymentcancelled.cshtml"
+    },
+    {
+      "label": "PaymentFailed.cshtml",
+      "file_type": "code",
+      "source_file": "Views/Checkout/PaymentFailed.cshtml",
+      "source_location": null,
+      "_origin": "ast",
+      "id": "views_checkout_paymentfailed",
+      "community": 30,
+      "norm_label": "paymentfailed.cshtml"
+    },
+    {
+      "label": "PaymentSuccess.cshtml",
+      "file_type": "code",
+      "source_file": "Views/Checkout/PaymentSuccess.cshtml",
+      "source_location": null,
+      "_origin": "ast",
+      "id": "views_checkout_paymentsuccess",
+      "community": 31,
+      "norm_label": "paymentsuccess.cshtml"
     },
     {
       "label": "Index.cshtml",
@@ -3053,7 +3226,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "views_home_index",
-      "community": 30,
+      "community": 32,
       "norm_label": "index.cshtml"
     },
     {
@@ -3063,7 +3236,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "views_home_privacy",
-      "community": 31,
+      "community": 33,
       "norm_label": "privacy.cshtml"
     },
     {
@@ -3183,7 +3356,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "views_purchases_viewer",
-      "community": 32,
+      "community": 34,
       "norm_label": "viewer.cshtml"
     },
     {
@@ -3193,7 +3366,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "views_shared_error",
-      "community": 33,
+      "community": 35,
       "norm_label": "error.cshtml"
     },
     {
@@ -3203,7 +3376,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "views_shared_layout",
-      "community": 34,
+      "community": 36,
       "norm_label": "_layout.cshtml"
     },
     {
@@ -3213,7 +3386,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "views_shared_loginpartial",
-      "community": 1,
+      "community": 3,
       "norm_label": "_loginpartial.cshtml"
     },
     {
@@ -3223,7 +3396,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "views_shared_loginpartial_cshtml_microsoft_aspnetcore_identity",
-      "community": 1,
+      "community": 3,
       "norm_label": "microsoft.aspnetcore.identity"
     },
     {
@@ -3233,7 +3406,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "signinmanager_identityuser",
-      "community": 1,
+      "community": 3,
       "norm_label": "signinmanager<identityuser>"
     },
     {
@@ -3243,7 +3416,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "usermanager_identityuser",
-      "community": 1,
+      "community": 3,
       "norm_label": "usermanager<identityuser>"
     },
     {
@@ -3253,7 +3426,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "views_shared_loginpartial_cshtml_identityuser",
-      "community": 1,
+      "community": 3,
       "norm_label": "identityuser"
     },
     {
@@ -3263,7 +3436,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "views_shared_validationscriptspartial",
-      "community": 35,
+      "community": 37,
       "norm_label": "_validationscriptspartial.cshtml"
     },
     {
@@ -3273,7 +3446,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "views_viewimports",
-      "community": 3,
+      "community": 8,
       "norm_label": "_viewimports.cshtml"
     },
     {
@@ -3283,7 +3456,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "digitalmarketplace_models",
-      "community": 3,
+      "community": 8,
       "norm_label": "digitalmarketplace.models"
     },
     {
@@ -3293,7 +3466,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "views_viewimports_cshtml_microsoft_aspnetcore_identity",
-      "community": 3,
+      "community": 8,
       "norm_label": "microsoft.aspnetcore.identity"
     },
     {
@@ -3303,7 +3476,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "system_io",
-      "community": 3,
+      "community": 8,
       "norm_label": "system.io"
     },
     {
@@ -3313,7 +3486,7 @@
       "source_location": null,
       "_origin": "ast",
       "id": "views_viewstart",
-      "community": 36,
+      "community": 38,
       "norm_label": "_viewstart.cshtml"
     },
     {
@@ -3323,7 +3496,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "wwwroot_js_site",
-      "community": 37,
+      "community": 39,
       "norm_label": "site.js"
     },
     {
@@ -3336,7 +3509,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_digitalmarketplace",
-      "community": 10,
+      "community": 4,
       "norm_label": "digitalmarketplace project"
     },
     {
@@ -3349,7 +3522,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_asp_net_core_8_0",
-      "community": 10,
+      "community": 4,
       "norm_label": "asp.net core 8.0 mvc"
     },
     {
@@ -3362,7 +3535,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_postgresql_npgsql",
-      "community": 10,
+      "community": 4,
       "norm_label": "postgresql with npgsql"
     },
     {
@@ -3375,7 +3548,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_identity_framework",
-      "community": 10,
+      "community": 4,
       "norm_label": "asp.net core identity"
     },
     {
@@ -3388,7 +3561,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_applicationdbcontext",
-      "community": 10,
+      "community": 4,
       "norm_label": "applicationdbcontext"
     },
     {
@@ -3401,7 +3574,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_iauthservice",
-      "community": 10,
+      "community": 4,
       "norm_label": "iauthservice interface"
     },
     {
@@ -3414,7 +3587,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_authservice",
-      "community": 10,
+      "community": 4,
       "norm_label": "authservice"
     },
     {
@@ -3427,7 +3600,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_ifileservice",
-      "community": 6,
+      "community": 4,
       "norm_label": "ifileservice interface"
     },
     {
@@ -3440,7 +3613,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_localfileservice",
-      "community": 6,
+      "community": 4,
       "norm_label": "localfileservice"
     },
     {
@@ -3453,7 +3626,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_cloudfileservice",
-      "community": 6,
+      "community": 4,
       "norm_label": "cloudfileservice"
     },
     {
@@ -3466,7 +3639,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_ipaymentservice",
-      "community": 6,
+      "community": 4,
       "norm_label": "ipaymentservice interface"
     },
     {
@@ -3479,7 +3652,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_mockpaymentservice",
-      "community": 6,
+      "community": 4,
       "norm_label": "mockpaymentservice"
     },
     {
@@ -3492,7 +3665,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_productservice",
-      "community": 6,
+      "community": 4,
       "norm_label": "productservice"
     },
     {
@@ -3505,7 +3678,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_purchaseservice",
-      "community": 6,
+      "community": 4,
       "norm_label": "purchaseservice"
     },
     {
@@ -3518,7 +3691,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_checkoutcontroller",
-      "community": 6,
+      "community": 4,
       "norm_label": "checkoutcontroller"
     },
     {
@@ -3531,7 +3704,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_purchasescontroller",
-      "community": 6,
+      "community": 4,
       "norm_label": "purchasescontroller"
     },
     {
@@ -3544,7 +3717,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_payment_flow",
-      "community": 6,
+      "community": 4,
       "norm_label": "payment flow (buy\u2192pending\u2192gateway\u2192callback\u2192completed/failed)"
     },
     {
@@ -3557,7 +3730,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_strategy_factory_pattern",
-      "community": 6,
+      "community": 4,
       "norm_label": "strategy/factory pattern in di"
     },
     {
@@ -3570,7 +3743,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_interface_based_di",
-      "community": 10,
+      "community": 4,
       "norm_label": "interface-based dependency injection"
     },
     {
@@ -3583,7 +3756,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_layer_flow",
-      "community": 10,
+      "community": 4,
       "norm_label": "layer flow (controllers\u2192services\u2192ef core\u2192postgresql)"
     },
     {
@@ -3596,7 +3769,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_product_model",
-      "community": 6,
+      "community": 4,
       "norm_label": "product domain model"
     },
     {
@@ -3609,7 +3782,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_purchase_model",
-      "community": 6,
+      "community": 4,
       "norm_label": "purchase domain model"
     },
     {
@@ -3622,7 +3795,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_storagesettings",
-      "community": 6,
+      "community": 4,
       "norm_label": "storagesettings configuration"
     },
     {
@@ -3635,7 +3808,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_authorize_convention",
-      "community": 6,
+      "community": 4,
       "norm_label": "[authorize] controller convention"
     },
     {
@@ -3661,7 +3834,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_razor_bootstrap",
-      "community": 10,
+      "community": 4,
       "norm_label": "razor views with bootstrap 5"
     },
     {
@@ -3674,7 +3847,7 @@
       "author": null,
       "contributor": null,
       "id": "agents_sslcommerz",
-      "community": 6,
+      "community": 4,
       "norm_label": "sslcommerz payment gateway placeholder"
     },
     {
@@ -3687,21 +3860,21 @@
       "author": null,
       "contributor": null,
       "id": "scaffoldingreadme_asp_net_core_identity",
-      "community": 10,
+      "community": 4,
       "norm_label": "asp.net core identity scaffolding (microsoft docs ref)"
     },
     {
-      "label": "MIT License \u2014 jQuery (OpenJS Foundation)",
+      "label": "MIT License \u2014 jQuery Validation Unobtrusive (.NET Foundation)",
       "file_type": "document",
-      "source_file": "wwwroot/lib/jquery/LICENSE.txt",
+      "source_file": "wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
       "source_location": null,
       "source_url": null,
       "captured_at": null,
-      "author": "OpenJS Foundation and other contributors",
+      "author": ".NET Foundation and Contributors",
       "contributor": null,
-      "id": "wwwroot_lib_jquery_license_mit",
+      "id": "wwwroot_lib_jquery_validation_unobtrusive_license_mit",
       "community": 17,
-      "norm_label": "mit license \u2014 jquery (openjs foundation)"
+      "norm_label": "mit license \u2014 jquery validation unobtrusive (.net foundation)"
     },
     {
       "label": "MIT License \u2014 jQuery Validation (J\u00f6rn Zaefferer)",
@@ -3717,17 +3890,17 @@
       "norm_label": "mit license \u2014 jquery validation (jorn zaefferer)"
     },
     {
-      "label": "MIT License \u2014 jQuery Validation Unobtrusive (.NET Foundation)",
+      "label": "MIT License \u2014 jQuery (OpenJS Foundation)",
       "file_type": "document",
-      "source_file": "wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "source_file": "wwwroot/lib/jquery/LICENSE.txt",
       "source_location": null,
       "source_url": null,
       "captured_at": null,
-      "author": ".NET Foundation and Contributors",
+      "author": "OpenJS Foundation and other contributors",
       "contributor": null,
-      "id": "wwwroot_lib_jquery_validation_unobtrusive_license_mit",
+      "id": "wwwroot_lib_jquery_license_mit",
       "community": 17,
-      "norm_label": "mit license \u2014 jquery validation unobtrusive (.net foundation)"
+      "norm_label": "mit license \u2014 jquery (openjs foundation)"
     }
   ],
   "links": [
@@ -4362,7 +4535,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L10",
+      "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
       "source": "controllers_checkoutcontroller",
@@ -4373,7 +4546,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L8",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
       "source": "controllers_checkoutcontroller",
@@ -4415,23 +4588,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L6",
-      "weight": 1.0,
-      "metadata": {
-        "using_kind": "namespace",
-        "target_fqn": "DigitalMarketplace.Data",
-        "scope_kind": "file"
-      },
-      "_origin": "ast",
-      "source": "controllers_checkoutcontroller",
-      "target": "csharp_namespace:daed75dfdb44df3d",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/HomeController.cs",
@@ -4468,7 +4624,7 @@
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L10",
+      "source_location": "L9",
       "weight": 1.0,
       "metadata": {
         "ref_token": "Controller"
@@ -4482,7 +4638,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L15",
+      "source_location": "L14",
       "weight": 1.0,
       "context": "field",
       "metadata": {
@@ -4497,33 +4653,59 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L25",
+      "source_location": "L71",
       "weight": 1.0,
       "_origin": "ast",
       "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller",
-      "target": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_buy",
+      "target": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_cancel",
       "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L68",
+      "source_location": "L61",
       "weight": 1.0,
       "_origin": "ast",
       "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller",
-      "target": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_callback",
+      "target": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_fail",
       "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L58",
+      "source_location": "L26",
       "weight": 1.0,
       "_origin": "ast",
       "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller",
-      "target": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_mockgateway",
+      "target": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_initiatecheckout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller",
+      "target": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_success",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L12",
+      "weight": 1.0,
+      "context": "field",
+      "metadata": {
+        "ref_token": "IPaymentService"
+      },
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller",
+      "target": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice",
       "confidence_score": 1.0
     },
     {
@@ -4534,26 +4716,11 @@
       "weight": 1.0,
       "context": "field",
       "metadata": {
-        "ref_token": "ApplicationDbContext"
+        "ref_token": "IPurchaseService"
       },
       "_origin": "ast",
       "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller",
-      "target": "data_applicationdbcontext_digitalmarketplace_data_applicationdbcontext",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L14",
-      "weight": 1.0,
-      "context": "field",
-      "metadata": {
-        "ref_token": "IPaymentService"
-      },
-      "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller",
-      "target": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice",
+      "target": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice",
       "confidence_score": 1.0
     },
     {
@@ -4602,14 +4769,14 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "context": "parameter_type",
       "metadata": {
         "ref_token": "Guid"
       },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_buy",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_initiatecheckout",
       "target": "controllers_checkoutcontroller_cs_guid",
       "confidence_score": 1.0
     },
@@ -4617,14 +4784,14 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
         "ref_token": "HttpPost"
       },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_buy",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_initiatecheckout",
       "target": "controllers_checkoutcontroller_cs_httppost",
       "confidence_score": 1.0
     },
@@ -4632,14 +4799,14 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "context": "generic_arg",
       "metadata": {
         "ref_token": "IActionResult"
       },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_buy",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_initiatecheckout",
       "target": "controllers_checkoutcontroller_cs_iactionresult",
       "confidence_score": 1.0
     },
@@ -4647,14 +4814,14 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "context": "return_type",
       "metadata": {
         "ref_token": "Task"
       },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_buy",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_initiatecheckout",
       "target": "controllers_checkoutcontroller_cs_task",
       "confidence_score": 1.0
     },
@@ -4664,39 +4831,36 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L52",
+      "source_location": "L34",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_buy",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_initiatecheckout",
       "target": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice_initiatepaymentasync"
     },
     {
-      "relation": "references",
-      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L58",
+      "source_location": "L32",
       "weight": 1.0,
-      "context": "parameter_type",
-      "metadata": {
-        "ref_token": "Guid"
-      },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_mockgateway",
-      "target": "controllers_checkoutcontroller_cs_guid",
-      "confidence_score": 1.0
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_initiatecheckout",
+      "target": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_creatependingpurchaseasync"
     },
     {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L68",
+      "source_location": "L61",
       "weight": 1.0,
       "context": "return_type",
       "metadata": {
         "ref_token": "Task"
       },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_callback",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_fail",
       "target": "controllers_checkoutcontroller_cs_task",
       "confidence_score": 1.0
     },
@@ -4704,29 +4868,29 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L68",
+      "source_location": "L44",
       "weight": 1.0,
-      "context": "generic_arg",
+      "context": "return_type",
       "metadata": {
-        "ref_token": "IActionResult"
+        "ref_token": "Task"
       },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_callback",
-      "target": "controllers_checkoutcontroller_cs_iactionresult",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_success",
+      "target": "controllers_checkoutcontroller_cs_task",
       "confidence_score": 1.0
     },
     {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L58",
+      "source_location": "L71",
       "weight": 1.0,
       "context": "return_type",
       "metadata": {
         "ref_token": "IActionResult"
       },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_mockgateway",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_cancel",
       "target": "controllers_checkoutcontroller_cs_iactionresult",
       "confidence_score": 1.0
     },
@@ -4734,14 +4898,44 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L68",
+      "source_location": "L61",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "metadata": {
+        "ref_token": "IActionResult"
+      },
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_fail",
+      "target": "controllers_checkoutcontroller_cs_iactionresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L44",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "metadata": {
+        "ref_token": "IActionResult"
+      },
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_success",
+      "target": "controllers_checkoutcontroller_cs_iactionresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L71",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
         "ref_token": "HttpPost"
       },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_callback",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_cancel",
       "target": "controllers_checkoutcontroller_cs_httppost",
       "confidence_score": 1.0
     },
@@ -4749,45 +4943,75 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L58",
+      "source_location": "L61",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
-        "ref_token": "AllowAnonymous"
+        "ref_token": "HttpPost"
       },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_mockgateway",
-      "target": "allowanonymous",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_fail",
+      "target": "controllers_checkoutcontroller_cs_httppost",
       "confidence_score": 1.0
     },
     {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L68",
+      "source_location": "L44",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
-        "ref_token": "AllowAnonymous"
+        "ref_token": "HttpPost"
       },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_callback",
-      "target": "allowanonymous",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_success",
+      "target": "controllers_checkoutcontroller_cs_httppost",
       "confidence_score": 1.0
     },
     {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L68",
+      "source_location": "L44",
       "weight": 1.0,
       "context": "parameter_type",
       "metadata": {
         "ref_token": "IFormCollection"
       },
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_callback",
-      "target": "controllers_checkoutcontroller_cs_iformcollection",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_success",
+      "target": "iformcollection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L44",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "IgnoreAntiforgeryToken"
+      },
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_success",
+      "target": "ignoreantiforgerytoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L44",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Route"
+      },
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_success",
+      "target": "route",
       "confidence_score": 1.0
     },
     {
@@ -4796,11 +5020,98 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "Controllers/CheckoutController.cs",
-      "source_location": "L78",
+      "source_location": "L54",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_callback",
-      "target": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice_validatepaymentasync"
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_success",
+      "target": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_markpurchasecompletedasync"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L61",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "metadata": {
+        "ref_token": "IFormCollection"
+      },
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_fail",
+      "target": "iformcollection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L71",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "IgnoreAntiforgeryToken"
+      },
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_cancel",
+      "target": "ignoreantiforgerytoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L61",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "IgnoreAntiforgeryToken"
+      },
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_fail",
+      "target": "ignoreantiforgerytoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L71",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Route"
+      },
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_cancel",
+      "target": "route",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L61",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Route"
+      },
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_fail",
+      "target": "route",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "Controllers/CheckoutController.cs",
+      "source_location": "L67",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "controllers_checkoutcontroller_digitalmarketplace_controllers_checkoutcontroller_fail",
+      "target": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_markpurchasefailedasync"
     },
     {
       "relation": "contains",
@@ -6775,6 +7086,23 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "metadata": {
+        "using_kind": "namespace",
+        "target_fqn": "DigitalMarketplace.Models",
+        "scope_kind": "file"
+      },
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice",
+      "target": "csharp_namespace:b38f8e118c7c65fa",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "Services/IPaymentService.cs",
       "source_location": "L1",
       "weight": 1.0,
@@ -6819,23 +7147,6 @@
       },
       "_origin": "ast",
       "source": "services_ipurchaseservice",
-      "target": "csharp_namespace:b38f8e118c7c65fa",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L1",
-      "weight": 1.0,
-      "metadata": {
-        "using_kind": "namespace",
-        "target_fqn": "DigitalMarketplace.Models",
-        "scope_kind": "file"
-      },
-      "_origin": "ast",
-      "source": "services_mockpaymentservice",
       "target": "csharp_namespace:b38f8e118c7c65fa",
       "confidence_score": 1.0
     },
@@ -6947,21 +7258,6 @@
     {
       "relation": "references",
       "confidence": "EXTRACTED",
-      "source_file": "Services/IPaymentService.cs",
-      "source_location": "L9",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "metadata": {
-        "ref_token": "Product"
-      },
-      "_origin": "ast",
-      "source": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice_initiatepaymentasync",
-      "target": "models_product_digitalmarketplace_models_product",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
       "source_file": "Services/IProductService.cs",
       "source_location": "L9",
       "weight": 1.0,
@@ -7031,21 +7327,6 @@
       },
       "_origin": "ast",
       "source": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_getuserpurchasesasync",
-      "target": "models_product_digitalmarketplace_models_product",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L8",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "metadata": {
-        "ref_token": "Product"
-      },
-      "_origin": "ast",
-      "source": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice_initiatepaymentasync",
       "target": "models_product_digitalmarketplace_models_product",
       "confidence_score": 1.0
     },
@@ -7183,8 +7464,23 @@
     {
       "relation": "references",
       "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L20",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "metadata": {
+        "ref_token": "Purchase"
+      },
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice_initiatepaymentasync",
+      "target": "models_purchase_digitalmarketplace_models_purchase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
       "source_file": "Services/IPaymentService.cs",
-      "source_location": "L9",
+      "source_location": "L8",
       "weight": 1.0,
       "context": "parameter_type",
       "metadata": {
@@ -7198,16 +7494,48 @@
     {
       "relation": "references",
       "confidence": "EXTRACTED",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L8",
+      "source_file": "Services/IPurchaseService.cs",
+      "source_location": "L12",
       "weight": 1.0,
-      "context": "parameter_type",
+      "context": "generic_arg",
       "metadata": {
         "ref_token": "Purchase"
       },
       "_origin": "ast",
-      "source": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice_initiatepaymentasync",
+      "source": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_creatependingpurchaseasync",
       "target": "models_purchase_digitalmarketplace_models_purchase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/PurchaseService.cs",
+      "source_location": "L40",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "metadata": {
+        "ref_token": "Purchase"
+      },
+      "_origin": "ast",
+      "source": "services_purchaseservice_digitalmarketplace_services_purchaseservice_creatependingpurchaseasync",
+      "target": "models_purchase_digitalmarketplace_models_purchase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "Program.cs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "metadata": {
+        "using_kind": "namespace",
+        "target_fqn": "DigitalMarketplace.Settings",
+        "scope_kind": "file"
+      },
+      "_origin": "ast",
+      "source": "program",
+      "target": "csharp_namespace:775b4846b8a54a1a",
       "confidence_score": 1.0
     },
     {
@@ -7404,6 +7732,45 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "metadata": {
+        "using_kind": "namespace",
+        "target_fqn": "DigitalMarketplace.Settings",
+        "scope_kind": "file"
+      },
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice",
+      "target": "csharp_namespace:775b4846b8a54a1a",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice",
+      "target": "csharp_namespace:bc3154675e8fecbd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice",
+      "target": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "Services/AuthService.cs",
@@ -7412,17 +7779,6 @@
       "_origin": "ast",
       "source": "services_authservice",
       "target": "csharp_namespace:bc3154675e8fecbd",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/AuthService.cs",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "services_authservice",
-      "target": "services_authservice_digitalmarketplace_services_authservice",
       "confidence_score": 1.0
     },
     {
@@ -7503,17 +7859,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L4",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "services_mockpaymentservice",
-      "target": "csharp_namespace:bc3154675e8fecbd",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "Services/ProductService.cs",
@@ -7539,6 +7884,113 @@
       "_origin": "ast",
       "source": "services_purchaseservice",
       "target": "csharp_namespace:bc3154675e8fecbd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L12",
+      "weight": 1.0,
+      "context": "field",
+      "metadata": {
+        "ref_token": "HttpClient"
+      },
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice",
+      "target": "httpclient",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice",
+      "target": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice_initiatepaymentasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L55",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice",
+      "target": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice_validatepaymentasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "metadata": {
+        "ref_token": "IPaymentService"
+      },
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice",
+      "target": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "context": "field",
+      "metadata": {
+        "ref_token": "AamarPaySettings"
+      },
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice",
+      "target": "settings_aamarpaysettings_digitalmarketplace_settings_aamarpaysettings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L20",
+      "weight": 1.0,
+      "context": "return_type",
+      "metadata": {
+        "ref_token": "Task"
+      },
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice_initiatepaymentasync",
+      "target": "services_aamarpaypaymentservice_cs_task",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/AamarPayPaymentService.cs",
+      "source_location": "L55",
+      "weight": 1.0,
+      "context": "return_type",
+      "metadata": {
+        "ref_token": "Task"
+      },
+      "_origin": "ast",
+      "source": "services_aamarpaypaymentservice_digitalmarketplace_services_aamarpaypaymentservice_validatepaymentasync",
+      "target": "services_aamarpaypaymentservice_cs_task",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/AuthService.cs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "services_authservice",
+      "target": "services_authservice_digitalmarketplace_services_authservice",
       "confidence_score": 1.0
     },
     {
@@ -7877,7 +8329,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "Services/IPaymentService.cs",
-      "source_location": "L9",
+      "source_location": "L8",
       "weight": 1.0,
       "_origin": "ast",
       "source": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice",
@@ -7888,7 +8340,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "Services/IPaymentService.cs",
-      "source_location": "L12",
+      "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
       "source": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice",
@@ -7896,24 +8348,10 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L6",
-      "weight": 1.0,
-      "metadata": {
-        "ref_token": "IPaymentService"
-      },
-      "_origin": "ast",
-      "source": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice",
-      "target": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Services/IPaymentService.cs",
-      "source_location": "L9",
+      "source_location": "L8",
       "weight": 1.0,
       "context": "return_type",
       "metadata": {
@@ -7928,7 +8366,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Services/IPaymentService.cs",
-      "source_location": "L12",
+      "source_location": "L9",
       "weight": 1.0,
       "context": "return_type",
       "metadata": {
@@ -7937,21 +8375,6 @@
       "_origin": "ast",
       "source": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice_validatepaymentasync",
       "target": "services_ipaymentservice_cs_task",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/IPaymentService.cs",
-      "source_location": "L12",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "metadata": {
-        "ref_token": "IFormCollection"
-      },
-      "_origin": "ast",
-      "source": "services_ipaymentservice_digitalmarketplace_services_ipaymentservice_validatepaymentasync",
-      "target": "services_ipaymentservice_cs_iformcollection",
       "confidence_score": 1.0
     },
     {
@@ -8169,6 +8592,17 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "Services/IPurchaseService.cs",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice",
+      "target": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_creatependingpurchaseasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/IPurchaseService.cs",
       "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
@@ -8185,6 +8619,28 @@
       "_origin": "ast",
       "source": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice",
       "target": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_hasuserpurchasedproductasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/IPurchaseService.cs",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice",
+      "target": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_markpurchasecompletedasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/IPurchaseService.cs",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice",
+      "target": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_markpurchasefailedasync",
       "confidence_score": 1.0
     },
     {
@@ -8235,6 +8691,36 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Services/IPurchaseService.cs",
+      "source_location": "L12",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "metadata": {
+        "ref_token": "Guid"
+      },
+      "_origin": "ast",
+      "source": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_creatependingpurchaseasync",
+      "target": "services_ipurchaseservice_cs_guid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/IPurchaseService.cs",
+      "source_location": "L12",
+      "weight": 1.0,
+      "context": "return_type",
+      "metadata": {
+        "ref_token": "Task"
+      },
+      "_origin": "ast",
+      "source": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_creatependingpurchaseasync",
+      "target": "services_ipurchaseservice_cs_task",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/IPurchaseService.cs",
       "source_location": "L11",
       "weight": 1.0,
       "context": "return_type",
@@ -8243,6 +8729,36 @@
       },
       "_origin": "ast",
       "source": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_getuserpurchasesasync",
+      "target": "services_ipurchaseservice_cs_task",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/IPurchaseService.cs",
+      "source_location": "L13",
+      "weight": 1.0,
+      "context": "return_type",
+      "metadata": {
+        "ref_token": "Task"
+      },
+      "_origin": "ast",
+      "source": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_markpurchasecompletedasync",
+      "target": "services_ipurchaseservice_cs_task",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/IPurchaseService.cs",
+      "source_location": "L14",
+      "weight": 1.0,
+      "context": "return_type",
+      "metadata": {
+        "ref_token": "Task"
+      },
+      "_origin": "ast",
+      "source": "services_ipurchaseservice_digitalmarketplace_services_ipurchaseservice_markpurchasefailedasync",
       "target": "services_ipurchaseservice_cs_task",
       "confidence_score": 1.0
     },
@@ -8352,84 +8868,6 @@
       "_origin": "ast",
       "source": "services_localfileservice_digitalmarketplace_services_localfileservice_uploadfileasync",
       "target": "services_localfileservice_cs_iformfile",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L6",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "services_mockpaymentservice",
-      "target": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L8",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice",
-      "target": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice_initiatepaymentasync",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L16",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice",
-      "target": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice_validatepaymentasync",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L8",
-      "weight": 1.0,
-      "context": "return_type",
-      "metadata": {
-        "ref_token": "Task"
-      },
-      "_origin": "ast",
-      "source": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice_initiatepaymentasync",
-      "target": "services_mockpaymentservice_cs_task",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L16",
-      "weight": 1.0,
-      "context": "return_type",
-      "metadata": {
-        "ref_token": "Task"
-      },
-      "_origin": "ast",
-      "source": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice_validatepaymentasync",
-      "target": "services_mockpaymentservice_cs_task",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "Services/MockPaymentService.cs",
-      "source_location": "L16",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "metadata": {
-        "ref_token": "IFormCollection"
-      },
-      "_origin": "ast",
-      "source": "services_mockpaymentservice_digitalmarketplace_services_mockpaymentservice_validatepaymentasync",
-      "target": "services_mockpaymentservice_cs_iformcollection",
       "confidence_score": 1.0
     },
     {
@@ -8633,6 +9071,17 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "Services/PurchaseService.cs",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "services_purchaseservice_digitalmarketplace_services_purchaseservice",
+      "target": "services_purchaseservice_digitalmarketplace_services_purchaseservice_creatependingpurchaseasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/PurchaseService.cs",
       "source_location": "L28",
       "weight": 1.0,
       "_origin": "ast",
@@ -8649,6 +9098,28 @@
       "_origin": "ast",
       "source": "services_purchaseservice_digitalmarketplace_services_purchaseservice",
       "target": "services_purchaseservice_digitalmarketplace_services_purchaseservice_hasuserpurchasedproductasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/PurchaseService.cs",
+      "source_location": "L60",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "services_purchaseservice_digitalmarketplace_services_purchaseservice",
+      "target": "services_purchaseservice_digitalmarketplace_services_purchaseservice_markpurchasecompletedasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/PurchaseService.cs",
+      "source_location": "L73",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "services_purchaseservice_digitalmarketplace_services_purchaseservice",
+      "target": "services_purchaseservice_digitalmarketplace_services_purchaseservice_markpurchasefailedasync",
       "confidence_score": 1.0
     },
     {
@@ -8685,6 +9156,36 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "Services/PurchaseService.cs",
+      "source_location": "L40",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "metadata": {
+        "ref_token": "Guid"
+      },
+      "_origin": "ast",
+      "source": "services_purchaseservice_digitalmarketplace_services_purchaseservice_creatependingpurchaseasync",
+      "target": "services_purchaseservice_cs_guid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/PurchaseService.cs",
+      "source_location": "L40",
+      "weight": 1.0,
+      "context": "return_type",
+      "metadata": {
+        "ref_token": "Task"
+      },
+      "_origin": "ast",
+      "source": "services_purchaseservice_digitalmarketplace_services_purchaseservice_creatependingpurchaseasync",
+      "target": "services_purchaseservice_cs_task",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/PurchaseService.cs",
       "source_location": "L28",
       "weight": 1.0,
       "context": "return_type",
@@ -8693,6 +9194,36 @@
       },
       "_origin": "ast",
       "source": "services_purchaseservice_digitalmarketplace_services_purchaseservice_getuserpurchasesasync",
+      "target": "services_purchaseservice_cs_task",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/PurchaseService.cs",
+      "source_location": "L60",
+      "weight": 1.0,
+      "context": "return_type",
+      "metadata": {
+        "ref_token": "Task"
+      },
+      "_origin": "ast",
+      "source": "services_purchaseservice_digitalmarketplace_services_purchaseservice_markpurchasecompletedasync",
+      "target": "services_purchaseservice_cs_task",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Services/PurchaseService.cs",
+      "source_location": "L73",
+      "weight": 1.0,
+      "context": "return_type",
+      "metadata": {
+        "ref_token": "Task"
+      },
+      "_origin": "ast",
+      "source": "services_purchaseservice_digitalmarketplace_services_purchaseservice_markpurchasefailedasync",
       "target": "services_purchaseservice_cs_task",
       "confidence_score": 1.0
     },
@@ -8709,6 +9240,28 @@
       "_origin": "ast",
       "source": "services_purchaseservice_digitalmarketplace_services_purchaseservice_getuserpurchasesasync",
       "target": "services_purchaseservice_cs_ienumerable",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Settings/AamarPaySettings.cs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "settings_aamarpaysettings",
+      "target": "csharp_namespace:775b4846b8a54a1a",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Settings/AamarPaySettings.cs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "settings_aamarpaysettings",
+      "target": "settings_aamarpaysettings_digitalmarketplace_settings_aamarpaysettings",
       "confidence_score": 1.0
     },
     {
@@ -9132,16 +9685,6 @@
       "source_location": null,
       "weight": 0.95,
       "source": "wwwroot_lib_jquery_license_mit",
-      "target": "wwwroot_lib_jquery_validation_license_mit"
-    },
-    {
-      "relation": "semantically_similar_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.95,
-      "source_file": "wwwroot/lib/jquery/LICENSE.txt",
-      "source_location": null,
-      "weight": 0.95,
-      "source": "wwwroot_lib_jquery_license_mit",
       "target": "wwwroot_lib_jquery_validation_unobtrusive_license_mit"
     },
     {
@@ -9153,6 +9696,16 @@
       "weight": 0.95,
       "source": "wwwroot_lib_jquery_validation_license_mit",
       "target": "wwwroot_lib_jquery_validation_unobtrusive_license_mit"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "wwwroot/lib/jquery/LICENSE.txt",
+      "source_location": null,
+      "weight": 0.95,
+      "source": "wwwroot_lib_jquery_license_mit",
+      "target": "wwwroot_lib_jquery_validation_license_mit"
     }
   ],
   "hyperedges": [
@@ -9199,5 +9752,5 @@
       "source_file": "wwwroot/lib/jquery/LICENSE.txt"
     }
   ],
-  "built_at_commit": "c0622be024d0a8c51e54ce075443cdb53ddf330e"
+  "built_at_commit": "f8670713a8bddece0cab0a77ac47ac54c01d68e5"
 }
