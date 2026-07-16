@@ -27,6 +27,7 @@ namespace DigitalMarketplace.Controllers
         {
             var product = await _context.Products.FindAsync(productId);
             if (product == null) return NotFound();
+            if (product.Price <= 0) return BadRequest("Invalid Price");
 
             var user = await _userManager.GetUserAsync(User);
 
