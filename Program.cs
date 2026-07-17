@@ -1,5 +1,6 @@
 using DigitalMarketplace.Data;
 using DigitalMarketplace.Services;
+using DigitalMarketplace.Settings;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
@@ -27,19 +28,17 @@ builder.Services.AddScoped<IFileService>(provider =>
     return provider.GetRequiredService<LocalFileService>();
 });
 
-// Register the mock payment service
-builder.Services.AddTransient<MockPaymentService>();
-
-// Map the Interface to the Mock Service
+// Register the real payment service (aamarPay)
+builder.Services.AddHttpClient<AamarPayPaymentService>();
 builder.Services.AddScoped<IPaymentService>(provider =>
-{
-    // Later, you can add an appsettings toggle here to switch to SSLCommerz!
-    return provider.GetRequiredService<MockPaymentService>();
-});
+    provider.GetRequiredService<AamarPayPaymentService>());
 
 builder.Services.AddScoped<IProductService, ProductService>();
 builder.Services.AddScoped<IPurchaseService, PurchaseService>();
 builder.Services.AddControllersWithViews();
+
+// Bind settings sections
+builder.Services.Configure<AamarPaySettings>(builder.Configuration.GetSection("AamarPaySettings"));
 
 // Add postgresql DbContext to the container.
 builder.Services.AddDbContext<ApplicationDbContext>(options =>

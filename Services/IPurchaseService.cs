@@ -9,5 +9,8 @@ namespace DigitalMarketplace.Services
     {
         Task<bool> HasUserPurchasedProductAsync(string userId, Guid productId);
         Task<IEnumerable<Product>> GetUserPurchasesAsync(string userId);
+        Task<Purchase> CreatePendingPurchaseAsync(Guid productId, string buyerId);
+        Task MarkPurchaseCompletedAsync(string transactionId);
+        Task MarkPurchaseFailedAsync(string transactionId);
     }
 }

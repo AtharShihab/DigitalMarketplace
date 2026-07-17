@@ -27,7 +27,7 @@
                     <h6 class="card-subtitle mb-2 text-success">$@item.Price.ToString("0.00")</h6>
                 </div>
                 <div class="card-footer bg-white border-top-0 d-flex gap-2">
-                    <form asp-controller="Checkout" asp-action="Buy" method="post" class="flex-grow-1">
+                    <form asp-controller="Checkout" asp-action="InitiateCheckout" method="post" class="flex-grow-1">
                         <input type="hidden" name="productId" value="@item.Id" />
                         <button type="submit" class="btn btn-primary w-100">Buy Now</button>
                     </form>

@@ -3,92 +3,91 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using DigitalMarketplace.Models;
 using DigitalMarketplace.Services;
-using DigitalMarketplace.Data;
 
 namespace DigitalMarketplace.Controllers
 {
-    [Authorize] // You must be logged in to buy something
+    [Authorize]
     public class CheckoutController : Controller
     {
-        private readonly ApplicationDbContext _context;
         private readonly IPaymentService _paymentService;
+        private readonly IPurchaseService _purchaseService;
         private readonly UserManager<IdentityUser> _userManager;
 
-        public CheckoutController(ApplicationDbContext context, IPaymentService paymentService, UserManager<IdentityUser> userManager)
+        public CheckoutController(
+            IPaymentService paymentService,
+            IPurchaseService purchaseService,
+            UserManager<IdentityUser> userManager)
         {
-            _context = context;
             _paymentService = paymentService;
+            _purchaseService = purchaseService;
             _userManager = userManager;
         }
 
-        // 1. INITIATE THE BUY
         [HttpPost]
-        public async Task<IActionResult> Buy(Guid productId)
+        public async Task<IActionResult> InitiateCheckout(Guid productId)
         {
-            var product = await _context.Products.FindAsync(productId);
-            if (product == null) return NotFound();
-            if (product.Price <= 0) return BadRequest("Invalid Price");
+            var buyer = await _userManager.FindByNameAsync(User.Identity.Name);
+            if (buyer == null) return Unauthorized();
 
-            var user = await _userManager.GetUserAsync(User);
+            var pendingPurchase = await _purchaseService.CreatePendingPurchaseAsync(productId, buyer.Id);
 
-            // Create a Pending Purchase Record
-            var purchase = new Purchase
-            {
-                Id = Guid.NewGuid(),
-                ProductId = product.Id,
-                BuyerId = user!.Id,
-                PurchaseDate = DateTime.UtcNow,
-                PurchasePrice = product.Price,
-                PaymentStatus = "Pending" // Crucial! They haven't paid yet.
-            };
+            var paymentUrl = await _paymentService.InitiatePaymentAsync(
+                pendingPurchase,
+                buyer.UserName,
+                buyer.Email,
+                buyer.PhoneNumber
+            );
 
-            _context.Purchases.Add(purchase);
-            await _context.SaveChangesAsync();
-
-            // Get the base URL of your local server (e.g., https://localhost:5001)
-            var baseUrl = $"{Request.Scheme}://{Request.Host}";
-
-            // Ask the Payment Service where to redirect the user
-            var gatewayUrl = await _paymentService.InitiatePaymentAsync(purchase, product, user.UserName!, user.Email!, baseUrl);
-
-            return Redirect(gatewayUrl);
+            return Redirect(paymentUrl);
         }
 
-        // 2. THE FAKE GATEWAY PAGE (Only used for Path A Mocking)
+        [HttpPost]
+        [IgnoreAntiforgeryToken]
         [AllowAnonymous]
-        public IActionResult MockGateway(Guid transactionId, decimal amount, string productName)
+        [Route("/Success")]
+        public async Task<IActionResult> Success([FromForm] IFormCollection form)
         {
-            ViewBag.TransactionId = transactionId;
-            ViewBag.Amount = amount;
-            ViewBag.ProductName = productName;
-            return View();
-        }
+            var (transactionId, isSuccessful) = _paymentService.ParseCallbackData(form);
 
-        // 3. THE CALLBACK (Webhook)
-        [HttpPost]
-        [AllowAnonymous] // Gateways are unauthenticated servers, they must be able to hit this!
-        public async Task<IActionResult> Callback(IFormCollection form)
-        {
-            var transactionId = Guid.Parse(form["transactionId"]!);
-            var purchase = await _context.Purchases.FindAsync(transactionId);
-            
-            if (purchase == null) return NotFound();
-
-            // Validate the payment using our service
-            var isValid = await _paymentService.ValidatePaymentAsync(form);
-
-            if (isValid)
+            if (isSuccessful && !string.IsNullOrEmpty(transactionId))
             {
-                purchase.PaymentStatus = "Completed";
-                await _context.SaveChangesAsync();
-                
-                // Redirect to a success page where they can download their file
-                return Content("Payment Successful! In the next step, we will build the download page.");
+                await _purchaseService.MarkPurchaseCompletedAsync(transactionId);
+                return View("PaymentSuccess");
             }
 
-            purchase.PaymentStatus = "Failed";
-            await _context.SaveChangesAsync();
-            return Content("Payment Failed.");
+            return RedirectToAction("Fail");
+        }
+
+        [HttpPost]
+        [IgnoreAntiforgeryToken]
+        [AllowAnonymous]
+        [Route("/Fail")]
+        public async Task<IActionResult> Fail([FromForm] IFormCollection form)
+        {
+            var (transactionId, _) = _paymentService.ParseCallbackData(form);
+
+            if (!string.IsNullOrEmpty(transactionId))
+            {
+                await _purchaseService.MarkPurchaseFailedAsync(transactionId);
+            }
+
+            return View("PaymentFailed");
+        }
+
+        [HttpPost]
+        [IgnoreAntiforgeryToken]
+        [AllowAnonymous]
+        [Route("/Cancel")]
+        public async Task<IActionResult> Cancel([FromForm] IFormCollection form)
+        {
+            var (transactionId, _) = _paymentService.ParseCallbackData(form);
+
+            if (!string.IsNullOrEmpty(transactionId))
+            {
+                await _purchaseService.MarkPurchaseFailedAsync(transactionId);
+            }
+
+            return View("PaymentCancelled");
         }
     }
 }
